@@ -15,7 +15,7 @@ export default function Home() {
           Software Engineer
         </p>
         <p className="mt-3 text-lg text-gray-400">
-          Real-time systems background, building toward fintech & trading infrastructure
+          Real-time systems background, interested in fintech & trading infrastructure
         </p>
       </header>
       <div className="mt-6 flex items-center gap-4 text-sm">

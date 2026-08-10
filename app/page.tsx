@@ -21,7 +21,7 @@ export default function Home() {
       </header>
 
       <div className="mt-6 flex items-center gap-4 text-sm">
-        
+        <a 
           href="https://github.com/theelvisalam"
           target="_blank"
           rel="noopener noreferrer"

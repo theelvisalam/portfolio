@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { ProjectCard } from "@/components/ProjectCard";
 
 export default function Home() {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -16,7 +17,7 @@ export default function Home() {
         </h1>
         <p className="mt-3 text-lg text-gray-400">Software Engineer</p>
         <p className="mt-3 text-lg text-gray-400">
-          Real-time systems background, interested in fintech & trading infrastructure
+          Real-time systems background
         </p>
       </header>
 
@@ -65,6 +66,15 @@ export default function Home() {
           />
         </div>
       )}
+      <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <ProjectCard
+          title="Options Pipeline"
+          description="Real-time options data pipeline with Kafka and Greeks calculations"
+          tags={["Python", "Kafka", "FastAPI"]}
+          githubLink="https://github.com/theelvisalam/options-pipeline"
+          liveLink="https://options-pipeline.vercel.app"
+        />
+      </div>
     </main>
   );
 }

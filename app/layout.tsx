@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import CanvasAnimation from './components/background';
+import CanvasAnimation from '@/components/background';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
